@@ -1,1 +1,1 @@
-test prity
+test prity test
